@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>LARMO Photography</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:'Poppins',sans-serif;
+background:#0f0f0f;
+color:white;
+scroll-behavior:smooth;
+}
+
+header{
+position:fixed;
+top:0;
+width:100%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 10%;
+background:#0f0f0f;
+z-index:1000;
+}
+
+.logo img{
+height:45px;
+}
+
+nav a{
+margin-left:25px;
+color:white;
+text-decoration:none;
+font-size:14px;
+transition:0.3s;
+}
+
+nav a:hover{
+opacity:0.7;
+}
+
+.hero{
+height:100vh;
+background:url("images/photo1.jpg") center/cover;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+padding:0 10%;
+}
+
+.hero h1{
+font-size:52px;
+margin-bottom:20px;
+}
+
+.hero p{
+max-width:600px;
+margin:auto;
+margin-bottom:30px;
+}
+
+.btn{
+display:inline-block;
+padding:14px 30px;
+background:white;
+color:black;
+text-decoration:none;
+font-weight:500;
+transition:0.3s;
+}
+
+.btn:hover{
+transform:scale(1.05);
+}
+
+section{
+padding:120px 10%;
+}
+
+h2{
+text-align:center;
+margin-bottom:50px;
+font-size:32px;
+}
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.gallery img{
+width:100%;
+border-radius:6px;
+cursor:pointer;
+transition:0.4s;
+}
+
+.gallery img:hover{
+transform:scale(1.05);
+}
+
+.about{
+max-width:750px;
+margin:auto;
+text-align:center;
+line-height:1.7;
+}
+
+.services-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+}
+
+.service{
+background:#1a1a1a;
+padding:40px;
+border-radius:10px;
+transition:0.3s;
+}
+
+.service:hover{
+transform:translateY(-8px);
+}
+
+.contact{
+text-align:center;
+}
+
+footer{
+padding:40px;
+text-align:center;
+background:#0a0a0a;
+margin-top:80px;
+}
+
+.lightbox{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.9);
+display:none;
+justify-content:center;
+align-items:center;
+z-index:2000;
+}
+
+.lightbox img{
+max-width:90%;
+max-height:85%;
+}
+
+.fade{
+opacity:0;
+transform:translateY(30px);
+transition:1s;
+}
+
+.fade.show{
+opacity:1;
+transform:translateY(0);
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<header>
+
+<div class="logo">
+<img src="images/logo.png">
+</div>
+
+<nav>
+
+<a href="#portfolio">Portfolio</a>
+<a href="#about">About</a>
+<a href="#services">Services</a>
+<a href="#contact">Contact</a>
+
+</nav>
+
+</header>
+
+
+
+<section class="hero">
+
+<div>
+
+<h1>LARMO Photography</h1>
+
+<p>
+Professional photography for food, lifestyle and events.
+High quality images that make your brand stand out.
+</p>
+
+<a href="#portfolio" class="btn">View Portfolio</a>
+
+</div>
+
+</section>
+
+
+
+<section id="portfolio">
+
+<h2 class="fade">Portfolio</h2>
+
+<div class="gallery fade">
+
+<img src="images/photo1.jpg">
+<img src="images/photo2.jpg">
+<img src="images/photo3.jpg">
+<img src="images/photo4.jpg">
+<img src="images/photo5.jpg">
+<img src="images/photo6.jpg">
+<img src="images/photo7.jpg">
+
+</div>
+
+</section>
+
+
+
+<section id="about">
+
+<h2 class="fade">About</h2>
+
+<div class="about fade">
+
+<p>
+LARMO Photography focuses on modern visual storytelling.
+We create professional photography for restaurants,
+brands, events and lifestyle projects. Our goal is to make
+products and moments look authentic, vibrant and memorable.
+</p>
+
+</div>
+
+</section>
+
+
+
+<section id="services">
+
+<h2 class="fade">Services</h2>
+
+<div class="services-grid fade">
+
+<div class="service">
+<h3>Food Photography</h3>
+<p>Professional photos for restaurants and cafés.</p>
+</div>
+
+<div class="service">
+<h3>Event Photography</h3>
+<p>Capturing authentic moments and people.</p>
+</div>
+
+<div class="service">
+<h3>Brand Content</h3>
+<p>Visual content for websites and social media.</p>
+</div>
+
+</div>
+
+</section>
+
+
+
+<section id="contact">
+
+<h2 class="fade">Contact</h2>
+
+<div class="contact fade">
+
+<p>Interested in working together?</p>
+
+<br>
+
+<a href="mailto:your@email.com" class="btn">Send Email</a>
+
+</div>
+
+</section>
+
+
+
+<footer>
+
+<p>© 2026 LARMO Photography</p>
+
+</footer>
+
+
+
+<div class="lightbox" id="lightbox">
+<img src="" id="lightbox-img">
+</div>
+
+
+
+<script>
+
+const images = document.querySelectorAll(".gallery img")
+const lightbox = document.getElementById("lightbox")
+const lightboxImg = document.getElementById("lightbox-img")
+
+images.forEach(img=>{
+img.addEventListener("click",()=>{
+lightbox.style.display="flex"
+lightboxImg.src = img.src
+})
+})
+
+lightbox.addEventListener("click",()=>{
+lightbox.style.display="none"
+})
+
+const faders = document.querySelectorAll(".fade")
+
+const observer = new IntersectionObserver(entries=>{
+entries.forEach(entry=>{
+if(entry.isIntersecting){
+entry.target.classList.add("show")
+}
+})
+})
+
+faders.forEach(el=>observer.observe(el))
+
+</script>
+
+
+</body>
+</html>
